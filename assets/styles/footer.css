@@ -1,0 +1,14 @@
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-block: 24px;
+    line-height: 0;
+    font: var(--text-sm);
+}
+
+footer ul {
+    display: flex;
+    gap: 24px;
+    list-style: none;
+}
